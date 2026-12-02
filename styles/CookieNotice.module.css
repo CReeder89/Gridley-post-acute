@@ -1,0 +1,63 @@
+.notice {
+  position: fixed;
+  right: 1rem;
+  bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  left: 1rem;
+  z-index: 1200;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+  max-width: 43rem;
+  margin-inline: auto;
+  padding: 1rem 1.25rem;
+  color: #24384a;
+  background: #fff;
+  border: 1px solid #d4dfe7;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 24px rgb(20 40 60 / 20%);
+}
+
+.notice > div {
+  flex: 1 1 17rem;
+}
+
+.notice h2 {
+  margin: 0 0 0.25rem;
+  color: inherit;
+  font-size: 1rem;
+}
+
+.notice p {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.notice a {
+  color: #174e77;
+  text-decoration: underline;
+}
+
+.notice button {
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  color: #fff;
+  background: #24384a;
+  border: 0;
+  border-radius: 0.375rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.notice :is(a, button):focus-visible {
+  outline: 2px solid #174e77;
+  outline-offset: 3px;
+}
+
+@media print {
+  .notice {
+    display: none;
+  }
+}

@@ -6,6 +6,7 @@ import '../styles/cnaAcademy.css'
 import type { AppProps } from 'next/app';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
+import CookieNotice from '../components/CookieNotice';
 // import Popup from '../components/Popup';
 import { ReCaptchaProvider } from "next-recaptcha-v3";
 import { AppRouterCacheProvider } from '@mui/material-nextjs/v15-appRouter';
@@ -23,6 +24,7 @@ const MyApp: React.FC<AppProps> = ({ Component, pageProps }) => {
         </div>
         {/* <Popup /> */}
         <Footer />
+        <CookieNotice />
         </div>
         </AppRouterCacheProvider>
       </ReCaptchaProvider>
