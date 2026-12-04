@@ -4,7 +4,7 @@ const PrivacyPolicy: React.FC = () => {
   return (
     <div style={containerStyle}>
       <h1>Privacy Policy</h1>
-      <p><strong>Last Updated: [Insert Date]</strong></p>
+      <p><strong>Last Updated: December 3, 2026</strong></p>
       <p>Welcome to Gridley Post Acute. Your privacy is important to us. This Privacy Policy explains how we collect, use, and share information about you when you visit our website.</p>
 
       <h2>1. Information We Collect</h2>
